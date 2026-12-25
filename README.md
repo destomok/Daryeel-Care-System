@@ -1,6 +1,7 @@
 <div align="center">
-
-<img src="docs/banner.svg" alt="DaryeelCare: book your doctor online" width="100%">
+<p align="center">
+  <img src="./banner.svg" alt="Daryeel Care System Banner" width="100%">
+</p>
 
 <br>
 
