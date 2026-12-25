@@ -14,7 +14,7 @@ define('DB_USER', 'root');
 define('DB_PASS', '');
 
 // true while we develop on our own computer, false on a real server
-define('DEV_MODE', true);
+define('DEV_MODE', false);
 
 if (DEV_MODE) {
     ini_set('display_errors', '1');
